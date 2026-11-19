@@ -1,0 +1,10 @@
+{
+  "description": "Streamline factory operations by allowing banks to manage and confirm fabric cuts, track piece counts, and customize orders for various products.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
